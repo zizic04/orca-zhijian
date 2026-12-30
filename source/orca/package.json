@@ -1,0 +1,26 @@
+{
+  "name": "zhijian-orca-build",
+  "version": "1.2.1",
+  "private": true,
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "cn": "0.5.2",
+    "esbuild": "0.25.12",
+    "lucide-react": "^1.86.0",
+    "perfect-freehand": "^1.2.3",
+    "radix-ui": "^1.8.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "roughjs": "^4.6.6"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zizic04/doodle-pad.git"
+  },
+  "description": "纸间，一间只属于你的手绘草稿室。",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  }
+}

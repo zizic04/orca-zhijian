@@ -1,0 +1,208 @@
+.zj-pages {
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  flex-shrink: 0;
+  background: #fff;
+  color: #34343e;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.zj-pages :is(button, select, label) {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 4px;
+  border: 0;
+  box-shadow: none;
+  border-radius: 8px;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 500;
+  color: #45454f;
+  background: #f3f3f7;
+  cursor: pointer;
+}
+
+.zj-pages button:disabled {
+  color: #9696a2;
+  cursor: default;
+}
+
+.zj-pages :is(button:not(:disabled), label, select):hover {
+  background: #edecf5;
+  color: #4e46a8;
+}
+
+.zj-pages :is(button[aria-selected="true"], button[aria-pressed="true"], button.zj-pages-add) {
+  background: #e9e7ff;
+  color: #4e46a8;
+  font-weight: 600;
+}
+
+.zj-pages :is(button, select):focus-visible,
+.zj-pages label:focus-within {
+  outline: 2px solid #665bc4;
+  outline-offset: -2px;
+}
+
+.zj-pages-tabs, .zj-pages-nav, .zj-pages-ratios, .zj-pages-columns,
+.zj-pages-actions, .zj-pages-palettes, .zj-pages-sheets, .zj-pages-grounds {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.zj-pages-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0 0 9px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: #fff;
+}
+
+.zj-pages-body, .zj-pages-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+.zj-pages-group { gap: 6px; }
+
+.zj-pages-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.zj-pages-group .zj-pages-title > :last-child {
+  color: #767682;
+  font-size: 11px;
+}
+
+.zj-pages button.zj-pages-add {
+  gap: 5px;
+  min-height: 36px;
+  font-size: 13px;
+}
+
+.zj-pages button.zj-pages-add:enabled:hover { background: #dedbff; }
+.zj-pages button.zj-pages-add:disabled { color: #767682; background: #f3f3f7; }
+.zj-pages-add span { font-size: 11px; font-weight: 500; }
+
+.zj-pages-nav {
+  grid-template-columns: minmax(0, 1fr) minmax(66px, 1.15fr) minmax(0, 1fr);
+}
+
+.zj-pages-nav select {
+  width: 100%;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  padding-inline: 1px;
+}
+
+.zj-pages-ratios, .zj-pages-grounds, .zj-pages-sheets {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.zj-pages-ratios button {
+  display: grid;
+  grid-template-rows: 18px auto;
+  place-items: center;
+  gap: 3px;
+  padding: 5px 1px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.zj-pages-ratios button span {
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  opacity: .85;
+}
+
+.zj-pages-columns {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.zj-pages-palettes { gap: 6px; }
+.zj-pages-palettes button {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 7px;
+  padding: 9px 7px;
+  border-radius: 10px;
+}
+.zj-pages-palettes .zj-pages-title { font-size: 13px; }
+
+.zj-pages-colors {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 2px;
+  width: 100%;
+}
+
+.zj-pages-colors span {
+  height: 16px;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px #19163312;
+}
+
+.zj-pages-sheets :is(button, label) {
+  position: relative;
+  flex-direction: column;
+  padding: 5px 2px;
+  font-size: 11px;
+  gap: 4px;
+}
+
+.zj-pages-sheets span {
+  width: min(24px, 90%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px #1916331c;
+}
+
+.zj-pages-sheets label span {
+  background: conic-gradient(#e68588, #f8cd80, #a7d59a, #8fc9f3, #b69bec, #e68588);
+}
+.zj-pages-sheets input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+@container (max-width: 199px) {
+  .zj-pages-ratios, .zj-pages-sheets, .zj-pages-grounds, .zj-pages-columns {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .zj-pages-palettes { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container (max-width: 169px) {
+  .zj-pages-nav select { grid-column: 1 / -1; grid-row: 1; }
+  .zj-pages-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+  .zj-pages {
+    max-height: min(18rem, 38dvh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .zj-pages :is(button, label, select) { min-height: 36px; }
+}

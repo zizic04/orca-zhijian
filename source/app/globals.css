@@ -1,0 +1,259 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "WenQuanYi Micro Hei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "SF Mono", ui-monospace, Menlo, "PingFang SC", monospace;
+  --font-heading: "Zhijian Hand", "KaiTi", "STKaiti", cursive;
+  --font-hand: "Zhijian Hand", "KaiTi", "STKaiti", cursive;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #151515;
+  --card: #ffffff;
+  --card-foreground: #2a2622;
+  --popover: #ffffff;
+  --popover-foreground: #2a2622;
+  --primary: #151515;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f1f5;
+  --secondary-foreground: #2a2622;
+  --muted: #f1f1f5;
+  --muted-foreground: #6b6b74;
+  --accent: #e0e0f0;
+  --accent-foreground: #2a2622;
+  --destructive: #c44536;
+  --border: rgba(42, 38, 34, 0.12);
+  --input: rgba(42, 38, 34, 0.16);
+  --ring: #6667ab;
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.9rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    user-select: none;
+  }
+  input,
+  textarea {
+    user-select: text;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/* 速写本风：奶油纸 + 黑墨描边 + 硬投影 */
+.dock {
+  background: #ffffff;
+  border: 2px solid #151515;
+  border-radius: 0.9rem;
+  box-shadow: 3px 4px 0 #151515;
+}
+
+.dock [data-slot="button"][data-variant="default"],
+.ink-button {
+  box-shadow: 2px 2px 0 rgba(21, 21, 21, 0.35);
+}
+
+.seal {
+  display: grid;
+  width: 2.35rem;
+  height: 2.35rem;
+  place-items: center;
+  border: 2px solid #151515;
+  border-radius: 0.55rem;
+  background: #6667ab;
+  color: #ffffff;
+  font-family: "Zhijian Kuaile", "Zhijian Hand", cursive;
+  font-size: 1.45rem;
+  line-height: 1;
+  transform: rotate(-6deg);
+}
+
+.mono-label {
+  font-family: "Zhijian Marker", -apple-system, "PingFang SC", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+
+.font-kuaile {
+  font-family: "Zhijian Kuaile", "Zhijian Hand", "PingFang SC", sans-serif;
+}
+
+.font-xiaolai {
+  font-family: "Zhijian Marker", -apple-system, "PingFang SC", sans-serif;
+}
+
+.sticky-note {
+  background: #e0e0f0;
+  box-shadow: 3px 4px 0 rgba(21, 21, 21, 0.18);
+}
+
+.dot-paper {
+  background-color: #ffffff;
+  background-image: radial-gradient(rgba(21, 21, 21, 0.16) 1px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+.desk-pencil {
+  position: absolute;
+  left: 1.25rem;
+  bottom: 1.1rem;
+  z-index: 15;
+  pointer-events: none;
+}
+
+.grain {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.18;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.55'/></svg>");
+}
+
+.grain-night {
+  opacity: 0.22;
+  mix-blend-mode: soft-light;
+}
+
+.kbd {
+  border: 1.5px solid #151515;
+  border-radius: 0.4rem;
+  background: #ffffff;
+  font-family: var(--font-mono);
+  padding: 0.05rem 0.4rem;
+  color: #5c534c;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.ink-scroll {
+  scrollbar-color: rgba(42, 38, 34, 0.25) transparent;
+  scrollbar-width: thin;
+}
+
+.soft-scroll {
+  scrollbar-color: rgba(42, 38, 34, 0.25) transparent;
+  scrollbar-width: thin;
+}
+/* pressed toggles: yellow highlighter with an ink outline */
+.dock [data-slot="button"][data-variant="default"][aria-pressed="true"] {
+  background: #e0e0f0;
+  color: #151515;
+  border: 2px solid #151515;
+  box-shadow: 2px 2px 0 #6667ab;
+}
+
+/* the 笔 / 墨 / 纸 tabs look like coloured index tabs */
+.index-tab {
+  border: 2px solid transparent;
+  border-radius: 0.6rem;
+  font-family: "Zhijian Kuaile", "Zhijian Hand", cursive;
+  font-size: 1.1rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.index-tab[aria-selected="true"] {
+  background: var(--tab);
+  border-color: #151515;
+  box-shadow: 2px 3px 0 #151515;
+  transform: translateY(-1px) rotate(-0.6deg);
+}
+.index-tab[aria-selected="false"]:hover {
+  background: color-mix(in oklab, var(--tab) 45%, transparent);
+}
+

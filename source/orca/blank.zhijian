@@ -1,0 +1,9 @@
+{
+  "app": "zhijian-album", "version": 1, "activeId": "first",
+  "sketches": [{
+    "id": "first", "name": "未命名草稿", "paper": "dots", "sheet": "#ffffff",
+    "frame": "free", "pages": [], "columns": 3, "activePageId": null,
+    "note": "", "paletteId": null, "updatedAt": 0, "elements": [],
+    "view": { "x": 0, "y": 0, "zoom": 1 }
+  }]
+}

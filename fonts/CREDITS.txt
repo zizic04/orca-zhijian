@@ -1,0 +1,76 @@
+纸间 · 字体版权声明
+下列署名取自随附字体的 name 表。字体按 SIL Open Font License 1.1 发布，全文见 OFL.txt。
+
+Zhijian Brush
+Copyright 2018 The MaShanZheng Project Authors (https://github.com/googlefonts/mashanzheng)
+
+Zhijian Casual
+© Copyright 2024, JasonHandwriting8p is created by Jason(Yu Ching Sung) under SIL Open Font License.
+
+Zhijian ChillRound
+Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic)
+
+Zhijian Cursive
+Copyright 2018 The ZhiMangXing Project Authors (https://github.com/googlefonts/zhimangxing)
+
+Zhijian Flow
+© Copyright 2023, JasonHandwriting7p is created by Jason(Yu Ching Sung) under SIL Open Font License.
+
+Zhijian Hand
+© Copyright 2020, JasonHandwriting2 is created by Jason(Yu Ching Sung) under SIL Open Font License.
+
+Zhijian Huangyou
+Copyright 2018 The ZCOOL QingKe HuangYou Project Authors (https://www.github.com/googlefonts/zcool-qingke-huangyou)
+
+Zhijian Kai
+Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'.
+Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+
+Zhijian Kuaile
+Copyright 2018 The ZCOOL KuaiLe Project Authors (https://github.com/googlefonts/zcool-kuaile)
+
+Zhijian Longcang
+Copyright 2018 The LongCang Project Authors (https://github.com/googlefonts/longcang)
+
+Zhijian Manhei
+Copyright 2021-2026 The LXGW Marker Gothic Project Authors (https://github.com/lxgw/LxgwMarkerGothic)
+
+Zhijian Maocao
+Copyright 2018 The Liu Jian Mao Cao Project Authors (https://www.github.com/googlefonts/liujianmaocao)
+
+Zhijian Marker
+Copyright 2020-2024 LXGW (https://github.com/lxgw/kose-font)
+Copyright 2014 Nozomi Seto (https://ja.osdn.net/projects/setofont/)
+
+Zhijian Quiet
+© Copyright 2025, JasonHandwriting9p is created by Jason(Yu Ching Sung) under SIL Open Font License.
+
+Zhijian Round
+© Copyright 2020, JasonHandwriting1 is created by Jason(Yu Ching Sung) under SIL Open Font License.
+
+Zhijian Smiley
+Copyright © 2022–2024 atelierAnchor. All rights reserved.
+
+Zhijian Song
+© 2017-2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+
+Zhijian Xiaowei
+Copyright 2018 The ZCOOL XiaoWei Project Authors (https://www.github.com/googlefonts/xiaowei)
+
+Zhijian Yozai
+Copyright 2020, 2024 LXGW (https://github.com/lxgw/yozai-font)
+Original Font Data Copyright (C) Y.OzVox.
+
+Zhijian Yuan975
+Copyright 2020-2026 LXGW (https://github.com/lxgw/975Yuan), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'.
+Copyright 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Source is a trademark of Adobe in the United States and/or other countries.
+Copyright 2024-2026 Tamcy (https://github.com/chiron-fonts/chiron-go-round-tc).
+Copyright 2024-2026 Takushun Wu (https://github.com/takushun-wu/), with Reserved Font Name 'WenYuan Rounded', '文渊圆体'.
+Copyright 2020 Chun yu Yao (https://github.com/max32002/swei-gothic)
+Copyright 2019 Ek Type (www.ektype.in)
+
+Zhijian Zhuokai
+Copyright (c) 2026, Warren2060. Kataoka Yuji {片岡佑之}.
+
+ChillRound
+© 2023 ChillType, with Reserved Font Name 'ChillRoundF' 'ChillRoundM'.

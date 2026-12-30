@@ -1,0 +1,54 @@
+{
+  "manifestVersion": 2,
+  "id": "zhijian",
+  "name": "纸间",
+  "version": "1.2.1",
+  "description": "在 Orca 项目里画图文、分镜和讲稿。为不同画幅开发的手绘画布，参考了 Excalidraw 的交互，支持多页放映和翻页笔记本。",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "capabilities": [],
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "zhijian",
+        "title": "纸间",
+        "extensions": [
+          ".zhijian"
+        ],
+        "entry": "index.html",
+        "priority": "default",
+        "frame": "isolated"
+      }
+    ],
+    "newFiles": [
+      {
+        "id": "drawing",
+        "title": "新建纸间画布",
+        "extension": ".zhijian",
+        "template": "blank.zhijian"
+      }
+    ]
+  },
+  "repository": "https://github.com/zizic04/orca-zhijian",
+  "author": {
+    "name": "zizic04",
+    "url": "https://github.com/zizic04"
+  },
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "纸间 · 一份草稿，多种画幅"
+  },
+  "screenshots": [
+    {
+      "path": "images/screen.png",
+      "alt": "用精装书预览手绘的《山野手记》，按左右方向键翻页。",
+      "caption": "用精装书预览手绘的《山野手记》，按左右方向键翻页。",
+      "theme": "light"
+    }
+  ],
+  "publisher": "zizic04"
+}

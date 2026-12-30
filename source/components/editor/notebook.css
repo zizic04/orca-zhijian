@@ -1,0 +1,186 @@
+.zj-notebook-settings[data-slot="dialog-content"],
+.zj-notebook-reader[data-slot="dialog-content"] {
+  max-width: none;
+  color: #282a3f;
+  background: #fff;
+  border: 1px solid #282a3f15;
+  border-radius: 20px;
+  box-shadow: 0 20px 70px #24233826, 0 3px 10px #4947630a;
+}
+.zj-notebook-settings[data-slot="dialog-content"] {
+  width: min(94vw, 650px);
+  max-height: 92dvh;
+  overflow-y: auto;
+  padding: clamp(15px, 4vw, 28px);
+  gap: 23px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.zj-notebook-settings [data-slot="dialog-header"] { gap: 6px; }
+.zj-notebook-settings [data-slot="dialog-title"] { font-size: 21px; font-weight: 620; line-height: 1.35; }
+.zj-notebook-settings [data-slot="dialog-description"] { font-size: 13px; color: #747580; line-height: 1.6; }
+.zj-notebook-settings h3 { font-size: 13px; margin-bottom: 10px; font-weight: 590; }
+.zj-binding-choices, .zj-format-choices {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.zj-format-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.zj-notebook-settings [role="radio"] {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #3f4051;
+  border-radius: 12px;
+  background: #f7f7f9;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  padding: 12px 0;
+  transition: background-color 150ms, border-color 150ms;
+}
+.zj-binding-choices [role="radio"] { flex-direction: column; }
+.zj-binding-sample {
+  width: 84%;
+  max-width: 92px;
+  filter: drop-shadow(0 3px 2px rgba(55,45,32,.14));
+}
+.zj-binding-choices .lucide-check {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  background: #6461bb;
+  color: white;
+  stroke-width: 3;
+  border-radius: 50%;
+  padding: 2px;
+}
+.zj-format-choices small { font-size: 12px; color: #727382; font-weight: normal; }
+.zj-notebook-settings [role="radio"]:hover { background: #efeff6; border-color: #dadaea; }
+.zj-notebook-settings [role="radio"][aria-checked="true"] {
+  background: #f1f0ff;
+  color: #49449c;
+  border-color: #7973ce;
+  box-shadow: inset 0 0 0 .5px #7973ce;
+}
+.zj-notebook-settings [role="radio"][aria-checked="true"] small { color: #666394; }
+.zj-notebook-footer {
+  display: flex;
+  gap: 7px;
+  justify-content: end;
+  border-top: 1px solid #e8e8ee;
+  padding-top: 18px;
+}
+.zj-notebook-footer > button {
+  border-radius: 10px;
+  min-height: 38px;
+  padding-inline: 14px;
+  box-shadow: none;
+  cursor: pointer;
+}
+.zj-notebook-footer > button:first-child { margin-right: auto; background: #efeeff; color: #4e46a8; }
+.zj-notebook-footer > button:first-child:hover { background: #e4e1ff; }
+.zj-notebook-footer > button:last-child { color: white; background: #5954b4; border-color: transparent; }
+.zj-notebook-footer > button:last-child:hover { background: #46419e; }
+.zj-notebook-reader[data-slot="dialog-content"] {
+  width: min(95vw, 1440px);
+  height: 93dvh;
+  padding: 0;
+  display: block;
+  overflow: hidden;
+}
+.zj-reader {
+  --surface: #faf9f6;
+  --text: #38394c;
+  --subtle: #eeede9;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
+  background: var(--surface);
+  color: var(--text);
+}
+.zj-reader[data-dark="true"] { --surface: #292a30; --text: #eeeef1; --subtle: #393a42; }
+.zj-reader-top, .zj-reader-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  gap: 10px;
+}
+.zj-reader-top { display: grid; grid-template-columns: 1fr minmax(0, 2fr) 1fr; }
+.zj-reader-top .zj-reader-title {
+  font-family: "Songti SC", "Noto Serif CJK SC", serif;
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.zj-reader-top button { justify-self: start; }
+.zj-reader-top select { justify-self: end; }
+.zj-reader :is(button, select) {
+  cursor: pointer;
+  min-height: 34px;
+  border-radius: 9px;
+  font-size: 13px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: var(--text);
+  white-space: nowrap;
+}
+.zj-reader :is(select, .zj-reader-bottom button) { background-color: var(--subtle); }
+.zj-reader-bottom button { width: 36px; height: 36px; padding: 0; border-radius: 50%; }
+.zj-reader :is(button, select):not(:disabled):hover { background-color: #e9e7ff; color: #4e46a8; }
+.zj-reader button:disabled { opacity: .4; cursor: default; }
+.zj-reader-bottom span { min-width: 80px; text-align: center; font-size: 13px; font-variant-numeric: tabular-nums; }
+.zj-reader-stage {
+  background: radial-gradient(ellipse at 44% 36%, #f6f5ef, #e9e7e1);
+  box-shadow: inset 0 0 0 1px #25232f06;
+  display: grid;
+  grid-template: minmax(0,1fr) / minmax(0,1fr);
+  place-items: center;
+  padding: clamp(12px, 3.5vmin, 44px);
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.zj-reader[data-dark="true"] .zj-reader-stage { background: radial-gradient(ellipse, #31313b, #202127); }
+.zj-reader-stage canvas {
+  grid-area: 1/1;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 0;
+  min-height: 0;
+  filter: drop-shadow(0 9px 9px #362c2224) drop-shadow(0 2px 2px #29273720);
+}
+.zj-reader-stage canvas[aria-hidden] { opacity: 0; pointer-events: none; }
+.zj-reader-bottom { position: relative; }
+.zj-reader-bottom .zj-reader-zoom { position: absolute; right: 15px; }
+.zj-reader-stage[data-zoom="true"] {
+  display: block;
+  overflow: auto;
+  align-content: safe center;
+  touch-action: pan-x pan-y;
+  overscroll-behavior: contain;
+}
+.zj-reader-stage[data-zoom="true"] canvas { max-width: none; max-height: none; margin: auto; }
+.zj-reader-stage[data-zoom="true"] canvas[aria-hidden] { display: none; }
+@media (max-width: 520px) {
+  .zj-binding-choices { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .zj-binding-sample { width: 64px; max-width: 95%; }
+  .zj-notebook-settings [role="radio"] { flex-direction: column; gap: 4px; padding: 7px 0; }
+  .zj-notebook-settings[data-slot="dialog-content"] { gap: 16px; }
+  .zj-notebook-footer { gap: 2px; padding-top: 14px; }
+  .zj-notebook-footer > button { padding-inline: 8px; font-size: 13px; }
+  .zj-reader-top { grid-template-columns: 1fr 1fr; padding: 9px; }
+  .zj-reader-top .zj-reader-title { position: absolute; width: 1px; height: 1px; overflow: hidden; }
+}
