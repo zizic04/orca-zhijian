@@ -2,7 +2,9 @@
 
 **一份草稿，多种画幅。** 在 Orca 项目里画分镜、排图文、放映讲稿。可以从一张空白画布开始，再把内容分成几页，装订成能翻阅的笔记本。
 
-![纸间手绘草稿与多种画幅示意](images/cover.png)
+![纸间编辑器实拍，页面工具中并排展示 4:3 与 9:16 手绘分镜](images/cover.jpg)
+
+**试着改改这份分镜。** 下载[海边短片.zhijian](https://github.com/zizic04/orca-zhijian/releases/download/v1.2.2/seaside.zhijian)，保存到项目后用纸间打开。按 **F** 展开页面面板，双击「去海边拍日出」换成你的标题。窗口较小时可以点「看全部」。图里是运行中的纸间编辑器，两页的线条、箭头和文字都可以选中修改。
 
 ## 为什么做纸间
 
@@ -15,7 +17,7 @@
 使用 Orca 桌面版 1.4.248 或以上版本。在插件市场搜索「纸间」，核对发布者 **zizic04**。也可以用命令安装指定版本，按 Orca 提示确认权限。
 
 ```sh
-orca plugin install zizic04/orca-zhijian@v1.2.1
+orca plugin install zizic04/orca-zhijian@v1.2.2
 ```
 
 1. 打开项目，点「＋」→「新建纸间画布」。选择项目里的文件夹，保留 `.zhijian` 后缀。

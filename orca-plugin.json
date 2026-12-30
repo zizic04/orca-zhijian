@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "zhijian",
   "name": "纸间",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "在 Orca 项目里画图文、分镜和讲稿。为不同画幅开发的手绘画布，参考了 Excalidraw 的交互，支持多页放映和翻页笔记本。",
   "license": "MIT",
   "engines": {
@@ -39,14 +39,14 @@
     "url": "https://github.com/zizic04"
   },
   "cover": {
-    "path": "images/cover.png",
-    "alt": "纸间 · 一份草稿，多种画幅"
+    "path": "images/cover.jpg",
+    "alt": "在纸间的页面工具中，把海边日出的 4:3 横版分镜和 9:16 竖屏草稿放在一起编辑。"
   },
   "screenshots": [
     {
       "path": "images/screen.png",
       "alt": "用精装书预览手绘的《山野手记》，按左右方向键翻页。",
-      "caption": "用精装书预览手绘的《山野手记》，按左右方向键翻页。",
+      "caption": "在「导出笔记本」中预览精装书。此处展示另一份示例草稿。",
       "theme": "light"
     }
   ],
