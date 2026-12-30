@@ -1,3 +1,4 @@
+import { loadSceneFonts } from "./font";
 import { download } from "./download";
 import { elementsBounds } from "./geometry";
 import { frameById } from "./palette";
@@ -10,6 +11,9 @@ function safeName(name: string) {
 }
 
 export async function exportPng(engine: SketchEngine) {
+  await loadSceneFonts(engine.elements);
+  await document.fonts.ready;
+  engine.remeasureText();
   const placed = engine.placedPages();
   const page = placed.find((item) => item.id === engine.activePageId) ?? placed[0];
   const bounds = elementsBounds(engine.elements);

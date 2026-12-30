@@ -1,0 +1,78 @@
+{
+  "brush": {
+    "size": 3358492,
+    "sha256": "599b414a20cbab101c0b3c77e15e076cc70b6acbf14fb07a3f09000f5279c033"
+  },
+  "casual": {
+    "size": 2516201,
+    "sha256": "65fa8c0cc82ccaf306d5cc3f249a03db2c7da96479a4402edc208ef74fba0262"
+  },
+  "chillround": {
+    "size": 1058531,
+    "sha256": "13b384f5dc5f2970a2532ee5258ea303015b296f628cbcc1af6cb86a483b5780"
+  },
+  "cursive": {
+    "size": 2392280,
+    "sha256": "2f7593ac22675c2d0cac1013995f7bbbc27b99ab34e4499b4f22254051c7ec03"
+  },
+  "flow": {
+    "size": 3169119,
+    "sha256": "87e065120a36180f710b0cfee43ff58efd5fabd1c68102d62717ef6c5e02a3a1"
+  },
+  "huangyou": {
+    "size": 1853192,
+    "sha256": "2f14063cc6eb6ecc9ff62d950c426447024a09d171f071b9934ba629a313b6e6"
+  },
+  "kai": {
+    "size": 1925045,
+    "sha256": "9da00dcf0e93ca49c9c8802ce26252d41e448d77130dbf2682aa05b00224322c"
+  },
+  "kuaile": {
+    "size": 922137,
+    "sha256": "d8421bd4654babc7949fea13cfd5367c4f7e122c14e7b7bbbda57654390da4fe"
+  },
+  "longcang": {
+    "size": 3046895,
+    "sha256": "f9ffc82e01264b750504a09c7f81c616c82caa79cef6f02c1a9f4a350fab8a1b"
+  },
+  "manhei": {
+    "size": 1563571,
+    "sha256": "e82c017054dceef56ae1d10c7b0cb5aeda6f50765800a2884a69848ec5bbc06d"
+  },
+  "maocao": {
+    "size": 2433711,
+    "sha256": "ce01b88db35b3804fb9551dae0d6af9c15ed1fd7c297abb2234616eaa12f6e38"
+  },
+  "quiet": {
+    "size": 2655740,
+    "sha256": "ee4bd42e374339fda48b395832f46995e500630c4b6959eff6c5395335c1b57e"
+  },
+  "round": {
+    "size": 2285164,
+    "sha256": "52dc8fc4b52b27e7124c32c71a47154e579c9a9ca8265b7514a750101dec3a9d"
+  },
+  "smiley": {
+    "size": 1348364,
+    "sha256": "25484548aa77d8d3f3f36d51520077ec5e49f4923e4f843a4b84868ecdd0fc9b"
+  },
+  "song": {
+    "size": 3321879,
+    "sha256": "7c4645d5f1756d9615ae59959e713a8d1d1cf4471806ef4bb9e7db7fc7edd2a1"
+  },
+  "xiaowei": {
+    "size": 1936515,
+    "sha256": "94761b8ca9962232b8482249c131c4f5e0ae1a92a9a03202d14c021998201831"
+  },
+  "yozai": {
+    "size": 1681964,
+    "sha256": "e558c02d1647856c262866ae378b948a89fbbe7838edd5d2b9d398473891ff5a"
+  },
+  "yuan975": {
+    "size": 1089049,
+    "sha256": "1384ba2c51a24405775d6b4d8c985e09810650a524607409e0ea58c2edd05e56"
+  },
+  "zhuokai": {
+    "size": 3046269,
+    "sha256": "0048b04e8444f1f5ddcadb1d34df7a8a9d219fc68ba5773a9483e5d7ec5de7c1"
+  }
+}

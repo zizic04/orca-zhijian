@@ -1,5 +1,8 @@
 "use client";
 
+import { chooseFont } from "./font-download";
+import { needsPack } from "@/lib/editor/fontfaces";
+
 import "./pages.css";
 import { Inspector, LinkEditor } from "./properties";
 
@@ -904,7 +907,8 @@ export function EditorChrome({
                     aria-pressed={activeFont === font.id}
                     className="h-10 px-1 text-[17px] font-normal md:h-9 md:text-[15px]"
                     style={{ fontFamily: fontFamilyCss(font.id) }}
-                    onClick={() => engine.setTextFont(font.id)}
+                    title={needsPack(font.id) ? "下载并导入" + font.label : font.label}
+                    onClick={() => chooseFont(engine, font.id)}
                   >
                     {font.label}
                   </Button>

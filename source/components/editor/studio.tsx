@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 
+import { FontDownloads } from "./font-download";
 import { EditorChrome } from "@/components/editor/chrome";
 import { WebLayer } from "./web";
 import { safeWebUrl } from "@/lib/editor/web";
@@ -289,11 +290,13 @@ export function Studio({ providedEngine }: { providedEngine?: SketchEngine } = {
     void registerFonts()?.then(settle);
     request();
     const unsubscribe = engine.subscribe(request);
+    window.addEventListener("zj-fonts-changed", settle);
     document.fonts?.addEventListener?.("loadingdone", settle);
     return () => {
       alive = false;
       window.clearTimeout(queued);
       unsubscribe();
+      window.removeEventListener("zj-fonts-changed", settle);
       document.fonts?.removeEventListener?.("loadingdone", settle);
     };
   }, [engine]);
@@ -684,6 +687,7 @@ export function Studio({ providedEngine }: { providedEngine?: SketchEngine } = {
           <MenuButton label="全选" hint="⌘/Ctrl A" onClick={() => run(() => engine.selectAll())} />
         </div>
       )}
+      <FontDownloads engine={engine} hidden={presenting || !!editingText || albumOpen || helpOpen || insertOpen} />
       <EditorChrome
         engine={engine}
         albumOpen={albumOpen}
@@ -781,7 +785,7 @@ function isTyping(target: EventTarget | null) {
 }
 
 function overlayOpen() {
-  return !!document.querySelector('[role="dialog"][data-state="open"], [role="alertdialog"], [role="menu"][data-state="open"], [role="listbox"]');
+  return !!document.querySelector('dialog[open], [role="dialog"][data-state="open"], [role="alertdialog"], [role="menu"][data-state="open"], [role="listbox"]');
 }
 
 // Normalize physical keys on non-Latin layouts without stealing IME or browser shortcuts.

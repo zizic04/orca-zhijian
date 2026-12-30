@@ -1,5 +1,8 @@
 "use client";
 
+import { chooseFont } from "./font-download";
+import { needsPack } from "@/lib/editor/fontfaces";
+
 import { useState, type ReactNode } from "react";
 import { AlignLeft, AlignCenter, AlignRight, ArrowUpRight, Link2, Link2Off, Globe, Eraser, Scissors } from "lucide-react";
 import type { SketchEngine } from "@/lib/editor/engine";
@@ -150,10 +153,10 @@ function TypeSettings({engine, selected}: PanelProps) {
     <Colors engine={engine} text/>
     <section><h3>字体</h3><div className="zj-row">
       {quick.map(id=>TEXT_FONTS.find(f=>f.id===id)!).map(f=><Choice key={f.id} name={f.label} active={font===f.id}
-        select={()=>engine.setTextFont(f.id)}><span style={{fontFamily:fontFamilyCss(f.id),fontSize:15}}>{f.label}</span></Choice>)}
+        select={()=>chooseFont(engine, f.id)}><span style={{fontFamily:fontFamilyCss(f.id),fontSize:15}}>{f.label}</span></Choice>)}
     </div>
-    <select aria-label="全部字体" value={font} onChange={e=>engine.setTextFont(e.target.value as typeof font)}>
-      {TEXT_FONTS.map(f=><option key={f.id} value={f.id}>{f.label}</option>)}
+    <select aria-label="全部字体" value={font} onChange={e=>chooseFont(engine, e.target.value as typeof font)}>
+      {TEXT_FONTS.map(f=><option key={f.id} value={f.id}>{f.label}{needsPack(f.id) ? " · 下载" : ""}</option>)}
     </select></section>
     <section><h3>字体大小</h3><div className="zj-row">
       {[18,28,40,60].map((n,i)=><Choice key={n} name={["小号","中号","大号","特大号"][i]} active={size===n}

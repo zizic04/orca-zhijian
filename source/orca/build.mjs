@@ -1,15 +1,25 @@
 // Rebuild the editor from a clean checkout. Keep shared assets in the release once.
 import { build } from "esbuild";
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "..");
 const repo = resolve(root, "..");
 const dist = join(here, "dist");
+// Never leave the previous full set in a reused distribution directory.
+for (const name of ["fonts", "dist/fonts"]) {
+  const path = name === "fonts" ? join(repo,name) : join(here,name);
+  if (!existsSync(path)) continue;
+  for (const file of readdirSync(path)) {
+    if (!["hand","marker","CREDITS.txt","OFL.txt"].includes(file)) {
+      throw Error("Unexpected asset in "+path+": "+file+". Use a clean build directory.");
+    }
+  }
+}
 const text = (path) => readFileSync(path, "utf8");
 const output = new Map();
-// Fonts and stickers account for nearly the whole 50 MiB allowance.
+// Optional fonts are distributed separately from the bundled editor.
 // Reuse the checked-in data literal, without executing the editor in Node.
 // Pass a replacement asset map (paths to strings) in assets.json to change it.
 const bundled = text(join(repo,"studio.js"));

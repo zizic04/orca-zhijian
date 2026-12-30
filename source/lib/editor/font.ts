@@ -1,4 +1,4 @@
-import { fontsRegistered } from "./fontfaces";
+import { fontsRegistered, restoreFont, fontReady } from "./fontfaces";
 import type { SceneElement, TextFont } from "./types";
 
 export const LINE_HEIGHT = 1.35;
@@ -90,8 +90,10 @@ export async function loadSceneFonts(elements: SceneElement[], extra: { font: Te
   };
   for (const element of elements) if (element.type === "text") take(element.font, element.text);
   for (const item of extra) take(item.font, item.text);
+  await Promise.all([...byFont.keys()].map(restoreFont));
   const jobs: Promise<unknown>[] = [];
   for (const [font, chars] of byFont) {
+    if (!fontReady(font)) continue;
     const fresh = [...chars].filter((ch) => !requested.has(`${font}:${ch}`));
     if (!fresh.length) continue;
     for (const ch of fresh) requested.add(`${font}:${ch}`);

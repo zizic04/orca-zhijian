@@ -4,7 +4,7 @@
 
 ![纸间编辑器实拍，页面工具中并排展示 4:3 与 9:16 手绘分镜](images/cover.jpg)
 
-**试着改改这份分镜。** 下载[海边短片.zhijian](https://github.com/zizic04/orca-zhijian/releases/download/v1.2.2/seaside.zhijian)，保存到项目后用纸间打开。按 **F** 展开页面面板，双击「去海边拍日出」换成你的标题。窗口较小时可以点「看全部」。图里是运行中的纸间编辑器，两页的线条、箭头和文字都可以选中修改。
+**试着改改这份分镜。** 下载[海边短片.zhijian](https://github.com/zizic04/orca-zhijian/releases/download/v1.3.0/seaside.zhijian)，保存到项目后用纸间打开。按 **F** 展开页面面板，双击「去海边拍日出」换成你的标题。窗口较小时可以点「看全部」。图里是运行中的纸间编辑器，两页的线条、箭头和文字都可以选中修改。
 
 ## 为什么做纸间
 
@@ -17,7 +17,7 @@
 使用 Orca 桌面版 1.4.248 或以上版本。在插件市场搜索「纸间」，核对发布者 **zizic04**。也可以用命令安装指定版本，按 Orca 提示确认权限。
 
 ```sh
-orca plugin install zizic04/orca-zhijian@v1.2.2
+orca plugin install zizic04/orca-zhijian@v1.3.0
 ```
 
 1. 打开项目，点「＋」→「新建纸间画布」。选择项目里的文件夹，保留 `.zhijian` 后缀。
@@ -27,10 +27,20 @@ orca plugin install zizic04/orca-zhijian@v1.2.2
 
 ![精装书模式下的《山野手记》预览](images/screen.png)
 
+## 按需添加字体
+
+「秀气」和「小赖」随插件提供，黑体使用系统字体。其他 19 款可以单独添加，试试为一段话换成楷体。
+
+1. 按 **V** 选中文字，在「全部字体」里选「楷体 · 下载」。
+2. 点「下载楷体」，允许 Orca 在浏览器打开 GitHub。也可以从[版本页](https://github.com/zizic04/orca-zhijian/releases/tag/v1.3.0)下载 `kai.zjfont`。
+3. 回到纸间，点「导入字体包」选中该文件，或把它拖进弹窗。通过校验后，文字会换成楷体。已有字体包可直接导入。
+
+字体保存在本机 Orca 的纸间存储中，重开后可离线使用。换电脑、卸载插件或清除插件数据后需要重新导入。字体不会写到画布文件里。打开旧画布时如果看到「暂用系统字体」，原字体选择仍然保留。点「补装」即可恢复，建议在导出前补齐。
+
 ## 保存和分享
 
 - 按 **⌘S** 或 **Ctrl+S** 保存到当前项目文件。自动写盘跟随 Orca 的自动保存设置。保留整个 `.zhijian` 文件可带走其中的多张草稿。
-- 字体和贴纸随插件提供。编辑器在沙盒中运行，只处理用它打开的文件，无额外权限。网页卡片保存 HTTPS 链接，点击后由 Orca 打开。
+- 贴纸随插件提供。编辑器在沙盒中运行，无额外权限。字体包下载和网页卡片均由你点击后交给 Orca 打开，画布内容不会随链接发送。
 - 导出的笔记本 HTML 和可重新编辑的 PNG 含草稿源数据。分享前请检查整张草稿的内容，包括画面外的素材。
 
 ## 源码与二次开发
@@ -38,5 +48,7 @@ orca plugin install zizic04/orca-zhijian@v1.2.2
 [编辑器源码](source/)与版本对应。在开发副本的 `source/orca` 下运行 `npm ci`、`npm test`、`npm run build`。生成的 `dist/studio.js` 可与根目录文件对照。安装入口和清单在仓库根目录。
 
 为控制安装包大小，构建脚本复用根目录 `studio.js` 中的离线图库与字体索引，并沿用随包样式和字库。要替换图库，可执行 `node build.mjs assets.json`，文件为以资源路径为键、文本内容为值的 JSON 对象。另见[纸间网页版项目](https://github.com/zizic04/doodle-pad)。浏览器交互测试需要 Playwright 和本机 Chrome。
+
+复现字体包时，从 `v1.2.2` 取出原版 `fonts` 文件夹，在 `source/orca` 下执行 `node font-packs.mjs 原版字体目录 仓库外的输出目录`。这会生成含字体署名和 OFL 的 19 个数据包，更新内置大小和 SHA-256 校验值。用 `FONT_PACKS=输出目录 node fontpack-test.cjs` 运行离线导入测试。发布新版时，字体文件未变化可以继续使用原来的下载链接。
 
 纸间代码采用 [MIT 许可](LICENSE)。再发布时请保留版权与许可声明。第三方素材和代码各自适用原许可，详见[贴纸和样式](THIRD_PARTY_NOTICES.txt)、[代码依赖](DEPENDENCIES.txt)、[字体署名](fonts/CREDITS.txt)和[字体许可](fonts/OFL.txt)。
